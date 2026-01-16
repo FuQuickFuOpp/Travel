@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путешествия по России - Открывайте невероятные места</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <i class="fas fa-mountain"></i>
+                    <span>РусскиеПути</span>
+                </a>
+                
+                <button class="menu-toggle" aria-label="Открыть меню">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Главная</a></li>
+                    <li><a href="#destinations" class="nav-link">Направления</a></li>
+                    <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                    <li><a href="#about" class="nav-link">О нас</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="#contact" class="btn btn-outline">Забронировать</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Главный баннер -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title animate-title">Откройте для себя <span class="highlight">Россию</span></h1>
+            <p class="hero-subtitle">Невероятные путешествия по самым красивым местам нашей страны</p>
+            <a href="#destinations" class="btn btn-primary">Исследовать направления</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Популярные направления -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Популярные направления</h2>
+            <p class="section-subtitle">Выберите свой следующий маршрут</p>
+            
+            <div class="destinations-grid">
+                <article class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1627891176986-1c2d0fd35857?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Байкал">
+                        <div class="card-label">Сезон: круглый год</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Озеро Байкал</h3>
+                        <p class="card-description">Самое глубокое озеро в мире с кристально чистой водой и уникальной природой.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-calendar"></i> 5-7 дней</span>
+                            <span><i class="fas fa-ruble-sign"></i> от 25 000</span>
+                        </div>
+                        <a href="#" class="btn btn-card">Подробнее</a>
+                    </div>
+                </article>
+                
+                <article class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Кавказские горы">
+                        <div class="card-label">Сезон: май-октябрь</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Кавказские горы</h3>
+                        <p class="card-description">Величественные горы, альпийские луга и древние традиции народов Кавказа.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-calendar"></i> 7-10 дней</span>
+                            <span><i class="fas fa-ruble-sign"></i> от 35 000</span>
+                        </div>
+                        <a href="#" class="btn btn-card">Подробнее</a>
+                    </div>
+                </article>
+                
+                <article class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1593693399746-69b6e815e1b1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Камчатка">
+                        <div class="card-label">Сезон: июль-сентябрь</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Камчатка</h3>
+                        <p class="card-description">Действующие вулканы, гейзеры и дикая природа на краю Земли.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-calendar"></i> 10-14 дней</span>
+                            <span><i class="fas fa-ruble-sign"></i> от 70 000</span>
+                        </div>
+                        <a href="#" class="btn btn-card">Подробнее</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Галерея путешествий</h2>
+            <p class="section-subtitle">Вдохновляющие моменты наших туристов</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Золотое кольцо">
+                    <div class="gallery-overlay">
+                        <h3>Золотое кольцо</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559661177-6f6e14e7cc5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w-800&q=80" alt="Алтай">
+                    <div class="gallery-overlay">
+                        <h3>Алтай</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1548013146-72479768bada?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Кольский полуостров">
+                    <div class="gallery-overlay">
+                        <h3>Кольский полуостров</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1626524373375-2d06f5c8e85b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Сочи">
+                    <div class="gallery-overlay">
+                        <h3>Сочи</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1513326738677-b964603b136d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Санкт-Петербург">
+                    <div class="gallery-overlay">
+                        <h3>Санкт-Петербург</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1547448526-5e9d57fa28f7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Сибирь">
+                    <div class="gallery-overlay">
+                        <h3>Сибирь</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Часто задаваемые вопросы -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Часто задаваемые вопросы</h2>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Какие документы нужны для путешествия по России?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Для граждан России достаточно внутреннего паспорта. Иностранным гражданам необходимо иметь действующую визу и миграционную карту, если это требуется.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Какое лучшее время для путешествий?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Зависит от региона: лето (июнь-август) лучше всего подходит для большинства регионов, зима (декабрь-февраль) - для зимних видов отдыха, а весна и осень - для культурного туризма.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Предоставляете ли вы страховку?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да, все наши туры включают медицинскую страховку. Также доступны расширенные опции страхования, включающие активный отдых и экстремальные виды деятельности.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма обратной связи -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title">Свяжитесь с нами</h2>
+                    <p class="contact-text">Заполните форму, и наш менеджер свяжется с вами в течение 24 часов для подбора идеального путешествия.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Адрес</h3>
+                                <p>Москва, ул. Путешественников, 15</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Телефон</h3>
+                                <p>+7 (495) 123-45-67</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>info@russian-travel.ru</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="travelForm">
+                        <div class="form-group">
+                            <label for="name">Имя *</label>
+                            <input type="text" id="name" name="name" required placeholder="Введите ваше имя">
+                            <div class="error-message"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                            <div class="error-message"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 999-99-99">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="destination">Интересующее направление</label>
+                            <select id="destination" name="destination">
+                                <option value="">Выберите направление</option>
+                                <option value="baikal">Озеро Байкал</option>
+                                <option value="caucasus">Кавказские горы</option>
+                                <option value="kamchatka">Камчатка</option>
+                                <option value="altai">Алтай</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Расскажите о ваших пожеланиях..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fas fa-mountain"></i>
+                        <span>РусскиеПути</span>
+                    </a>
+                    <p class="footer-text">Открываем Россию вместе с вами с 2010 года.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Направления</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Байкал</a></li>
+                        <li><a href="#">Кавказ</a></li>
+                        <li><a href="#">Камчатка</a></li>
+                        <li><a href="#">Алтай</a></li>
+                        <li><a href="#">Золотое кольцо</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Компания</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                        <li><a href="#">Блог</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Подписка</h3>
+                    <p>Получайте новости о специальных предложениях</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn btn-subscribe">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 РусскиеПути. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <button id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
